@@ -172,15 +172,10 @@ p {
   margin-bottom: .5em;
 }
 
-a, span[role="button"] {
+a {
   text-decoration: none;
   color: var(--accent);
   font-weight: 600;
-}
-
-span[role="button"] {
-  cursor: pointer;
-  tab-index: 0;
 }
 
 figure {
@@ -262,7 +257,7 @@ footer img {
     color: var(--light);
     background-color: var(--dark);
   }
-  a, nav a, .dropdown, .dropdown-content a, div[role="button"], span[role="button"] {
+  a, nav a, .dropdown, .dropdown-content a, div[role="button"] {
     color: var(--brand);
   }
   .dropdown {
