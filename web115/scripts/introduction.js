@@ -150,7 +150,16 @@ form.addEventListener('submit', function(event) {
   loadImage(event);
   const name = `${firstNameInput.value.trim()} ${lastNameInput.value.trim()}`;
   const nickname = `${nicknameAdjectiveInput.value.trim()} ${nicknameAnimalInput.value.trim()}`;
-  const quoteTrim = quoteInput.value.trim().replace(/^['"]+|['"]+$/g, '');;
+  const quoteTrim = quoteInput.value.trim().replace(/^['"]+|['"]+$/g, '');
+
+  // Add default courses if none are provided
+  if (items.length === 0) {
+    items.push(
+      { codeValue: "WEB140", itemValue: "Web Development Tools", reasonValue: "Required for program" },
+      { codeValue: "WEB115", itemValue: "Web Markup and Scripting", reasonValue: "Required for program" },
+      { codeValue: "CTS240", itemValue: "Project Management", reasonValue: "Required for program" }
+    );
+  }
   
   // Display form data in the output div
   output.innerHTML = `
