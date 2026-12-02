@@ -155,11 +155,6 @@ document.querySelectorAll('nav [role="button"]').forEach((link) => {
   console.log("fired1");
 });
 
-document.querySelectorAll('span [role="button"]').forEach((link) => {
-  link.addEventListener('click', handleNavigation);
-  console.log("fired2");
-});
-
 window.addEventListener('DOMContentLoaded', async() => {
   const hash = window.location.hash;
   if (hash === '#home' || hash === '') {
