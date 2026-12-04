@@ -22,60 +22,8 @@
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
   </head>
   <body>
-<!-- When I try to use an included header, the js has trouble accessing the links, so I just put it here directly -->
-    <header>
-      <div class="header-container">
-        <h1>Angela McCrary-Roffis's Adventurous Musk Rat <span class="flower">&#10051;</span> WEB115</h1>
-        <a href="./" aria-disabled="true">
-          <picture>
-            <source srcset="images/LogoDefault.svg" media="(prefers-color-scheme: light)" class="wordmark">
-            <source srcset="images/LogoDarkMode.svg" media="(prefers-color-scheme: dark)" class="wordmark">
-            <img src="images/LogoDefault.svg" alt="McRoffis Designs Logo" class="wordmark">
-          </picture>
-        </a>
-      </div>
 
-      <hr>
-
-      <nav>
-        <ul>
-          <li class="dropdown">
-            <span class="flower">&#10051;</span> Home
-            <ul class="dropdown-content">
-              <li><a href="index.html">Home</a></li>
-              <li><div role="button" id="home" data-destination="components/index.html">Home (2)</div></li>
-            </ul>      
-          </li>
-          <li><div role="button" id="introduction" data-destination="components/introduction.html">Introduction</div></li>
-          <li><div role="button" id="about" data-destination="components/about.html">About</div></li>
-          <li><div role="button" id="contract" data-destination="components/contract.html">Contract</div></li>
-          <li><div role="button" id="brandboard" data-destination="components/brandboard.html">Brand Board</div></li>
-          <li class="dropdown">
-            <span class="flower">&#10051;</span> Fizz Buzz
-            <ul class="dropdown-content">
-              <li><div role="button" data-destination="components/fizzbuzz0.html" id="fizzbuzz0">Fizz Buzz 0</div></li>
-              <li><div role="button" data-destination="components/fizzbuzz1.html" id="fizzbuzz1">Fizz Buzz 1</div></li>
-              <li><div role="button" data-destination="components/fizzbuzz2.html" id="fizzbuzz2">Fizz Buzz 2</div></li>
-              <li><div role="button" data-destination="components/fizzbuzz3.html" id="fizzbuzz3">Fizz Buzz 3</div></li>
-              <li><div role="button" data-destination="components/fizzbuzz4.html" id="fizzbuzz4">Fizz Buzz 4</div></li>
-            </ul>      
-          </li>
-          <li><div role="button" id="fccfsjs" data-destination="components/fccfsjs_outline.html">FCC JS Outline</div></li>
-          <li><div role="button" id="introform" data-destination="components/intro_form.html">Introduction Form</div></li>
-        </ul>
-      </nav>
-
-      <hr>
-
-      <nav class="secondary-nav">
-        <ul>
-          <li><a href="one_page_site_original/index.html" target="_blank">One Page Site Original</a></li>
-          <li><a href="one_page_site_copy/index.html" target="_blank">One Page Site Copy</a></li>
-        </ul>
-      </nav>
-
-      <hr>
-    </header>
+    <div data-include="components/header2.html"></div>
 
     <!-- classes, ids, and divs used for styling and scripting -->
     <div id="main-content"></div>

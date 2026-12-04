@@ -150,10 +150,10 @@ const handleNavigation = async (event) => {
   window.location.hash = hash;
 };
 
-document.querySelectorAll('nav [role="button"]').forEach((link) => {
-  link.addEventListener('click', handleNavigation);
-  console.log("fired1");
-});
+// document.querySelectorAll('nav [role="button"]').forEach((link) => {
+//   link.addEventListener('click', handleNavigation);
+//   console.log("fired1");
+// });
 
 window.addEventListener('DOMContentLoaded', async() => {
   const hash = window.location.hash;
@@ -167,4 +167,13 @@ window.addEventListener('DOMContentLoaded', async() => {
     const destination = `components/${hash.substring(1)}.html`;
     handleHTMLUpdate(destination);
   }
+});
+
+document.addEventListener("click", (event) => {
+  const link = event.target.closest("[data-destination]");
+  if (!link) return;
+  document.querySelectorAll('nav [role="button"]').forEach((link) => {
+    link.addEventListener('click', handleNavigation);
+    console.log("fired1");
+  });
 });
