@@ -107,11 +107,6 @@ button:active {
   color: var(--light);
 }
 
-li {
-  align-items: center;
-  margin: 5px 0;
-}
-
 .flex {
   display: flex;
 }
