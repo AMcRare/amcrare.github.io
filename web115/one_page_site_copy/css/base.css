@@ -53,7 +53,15 @@ main {
 }
 
 figure {
-  margin: 1em 40px;
+  width: 250px;
+  margin: 0 auto;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  overflow: hidden;
 }
 
 hr {
